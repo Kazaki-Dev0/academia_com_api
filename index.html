@@ -189,7 +189,8 @@
         try {
             const res = await fetch(`${API_BASE}/Instrutores`);
             if (!res.ok) throw new Error();
-            const instrutores = await res.json();
+            const instrutores = await res.json(); 
+            
 
             select.innerHTML = '<option value="">Selecione um instrutor...</option>';
             instrutores.forEach(inst => {
